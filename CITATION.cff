@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it."
+title: "What it takes to get data from 172 major websites: official APIs, robots.txt rules and plain-request answers"
+type: dataset
+authors:
+  - name: "Scraper Finder"
+    website: "https://scraperfinder.com"
+url: "https://scraperfinder.com/what-it-takes/"
+repository-code: "https://github.com/bolvein-firex/web-data-access-study"
+license: CC-BY-4.0
+date-released: "2026-11-13"
+keywords: [robots.txt, web scraping, APIs, AI crawlers, GPTBot, open data]
