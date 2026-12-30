@@ -3,7 +3,7 @@
 For each of 172 websites people commonly want data from (Amazon, LinkedIn, Zillow, Indeed, Google Maps and the
 rest), this dataset records whether there is an official API anyone can use, what its robots.txt says to crawlers,
 which AI crawlers it names, and whether it answered one plain HTTPS request for two public files. Facts read
-9 November 2026 to 13 November 2026; last change 13 November 2026.
+9 November 2026 to 30 December 2026; last change 30 December 2026.
 
 It is the data behind **[scraperfinder.com/what-it-takes](https://scraperfinder.com/what-it-takes/)**, released under
 CC BY 4.0 with the script that draws the charts below.
@@ -14,17 +14,17 @@ CC BY 4.0 with the script that draws the charts below.
   uses (47), keep it for partners (36), have none (45) or retired it (5).
 - **59 (34%) refused a plain request** for their robots.txt or their terms page.
   22 of them refused the robots.txt itself, 21 with a 403: the file written for robots, withheld from a robot.
-- **14 robots.txt files disallow every path** for crawlers without their own rules: Baidu, Facebook, Google News, IMDb, LinkedIn, Naver, Pinterest, Quora, Reddit, TikTok Ads Library, Trustpilot, X (Twitter), Yelp, ZipRecruiter.
-- **63 of the 130 robots.txt files read name AI crawlers.** GPTBot (44) and ClaudeBot (41) are named most;
+- **18 robots.txt files disallow every path** for crawlers without their own rules: Baidu, Facebook, Google News, IMDb, LinkedIn, LinkedIn Ad Library, LinkedIn Jobs, Meta Ad Library, Naver, Pinterest, Quora, Realtor.com, Reddit, TikTok Ads Library, Trustpilot, X (Twitter), Yelp, ZipRecruiter.
+- **70 of the 134 robots.txt files read name AI crawlers.** GPTBot (49) and ClaudeBot (46) are named most;
   6 files name GPTBot but not ClaudeBot, 3 the reverse. Snapchat names the most: 25.
-- **10 websites have no public API and a robots.txt that disallows every path:** Facebook, Google News, IMDb, LinkedIn, Naver, Quora, Reddit, TikTok Ads Library, Trustpilot, ZipRecruiter.
+- **14 websites have no public API and a robots.txt that disallows every path:** Facebook, Google News, IMDb, LinkedIn, LinkedIn Ad Library, LinkedIn Jobs, Meta Ad Library, Naver, Quora, Realtor.com, Reddit, TikTok Ads Library, Trustpilot, ZipRecruiter.
 
 ![Official API status of 172 major websites](charts/official-api.svg)
 
 ## Websites without an open API screen scripts more often
 
-Split by API status, the websites with no API at all refused the plain request 22 times out of 45
-(49%), against 8 of 39 (21%) for websites with a public API: 2.4 times the rate.
+Split by API status, the websites with no API at all refused the plain request 21 times out of 45
+(47%), against 7 of 39 (18%) for websites with a public API: 2.6 times the rate.
 The groups are small and the request is a single one, so read it as a tendency, not a law. It fits what anyone who
 has tried to collect data has seen: the websites that offer no front door are also the ones guarding the side door.
 
@@ -41,22 +41,22 @@ down. The per-website pages quote the actual rules.
 
 | Kind of website | Websites | Public API | No API | robots.txt disallows every path | Refused a plain request | Name AI crawlers |
 |---|---:|---:|---:|---:|---:|---:|
-| Ecommerce | 36 | 4 | 9 | 0 | 13 | 8 |
-| Jobs | 20 | 6 | 8 | 1 | 8 | 10 |
-| Real estate | 13 | 0 | 9 | 0 | 7 | 3 |
+| Ecommerce | 36 | 4 | 9 | 0 | 14 | 7 |
+| Jobs | 20 | 6 | 8 | 1 | 8 | 9 |
+| Real estate | 13 | 0 | 9 | 1 | 7 | 3 |
 | Social network | 10 | 3 | 1 | 4 | 3 | 5 |
-| Travel | 10 | 0 | 1 | 0 | 5 | 5 |
-| Sports and gaming | 6 | 1 | 3 | 0 | 2 | 1 |
-| Local and place data | 5 | 3 | 0 | 0 | 0 | 1 |
+| Travel | 10 | 0 | 1 | 0 | 5 | 6 |
+| Sports and gaming | 6 | 1 | 3 | 0 | 2 | 2 |
+| Local and place data | 5 | 3 | 0 | 0 | 0 | 2 |
 | News and publishing | 5 | 1 | 2 | 1 | 1 | 3 |
-| Video | 5 | 3 | 0 | 0 | 0 | 2 |
-| Ads and transparency | 4 | 0 | 2 | 1 | 2 | 0 |
+| Video | 5 | 3 | 0 | 0 | 0 | 3 |
+| Ads and transparency | 4 | 0 | 2 | 3 | 1 | 2 |
 | Finance and markets | 4 | 2 | 1 | 0 | 2 | 1 |
 | Media and entertainment | 4 | 0 | 0 | 1 | 0 | 4 |
 | Research and reference | 4 | 3 | 1 | 0 | 0 | 0 |
-| Search results | 4 | 1 | 0 | 1 | 0 | 0 |
+| Search results | 4 | 1 | 0 | 1 | 0 | 1 |
 | SEO and web analytics | 4 | 1 | 0 | 0 | 1 | 1 |
-| Other | 38 | 11 | 8 | 5 | 15 | 19 |
+| Other | 38 | 11 | 8 | 6 | 15 | 21 |
 
 "Other" groups kinds with fewer than four websites.
 
@@ -95,7 +95,7 @@ robots.txt is a crawling convention and the terms page is the contract. This is 
 credit and a link to https://scraperfinder.com/what-it-takes/
 
 > Scraper Finder (2026). What it takes to get data from 172 major websites: official APIs, robots.txt rules and
-> plain-request answers. Updated 13 November 2026. https://scraperfinder.com/what-it-takes/
+> plain-request answers. Updated 30 December 2026. https://scraperfinder.com/what-it-takes/
 
 Published by [Scraper Finder](https://scraperfinder.com), which maps the routes to each website's data (official API,
 hosted tools, open source). The robots.txt files, terms pages and repositories are read again every week and this
